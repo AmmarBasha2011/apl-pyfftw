@@ -1,0 +1,20 @@
+{
+  "name": "pyfftw",
+  "package": "pyFFTW",
+  "version": "1.0.0",
+  "title": "مكتبة pyfftw — مكتبة pyfftw للغة APL للغة APL",
+  "description": "مكتبة pyfftw للغة APL. كلمات عربية للغة APL تلف حزمة pyfftw.",
+  "entry": "pyfftw_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyFFTW"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfftw"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfftw"
+}
